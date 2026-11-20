@@ -1,0 +1,14 @@
+/Users/propaganda/Desktop/основы проги (с#)/lab3/bin/Debug/net9.0/lab3
+/Users/propaganda/Desktop/основы проги (с#)/lab3/bin/Debug/net9.0/lab3.deps.json
+/Users/propaganda/Desktop/основы проги (с#)/lab3/bin/Debug/net9.0/lab3.runtimeconfig.json
+/Users/propaganda/Desktop/основы проги (с#)/lab3/bin/Debug/net9.0/lab3.dll
+/Users/propaganda/Desktop/основы проги (с#)/lab3/bin/Debug/net9.0/lab3.pdb
+/Users/propaganda/Desktop/основы проги (с#)/lab3/obj/Debug/net9.0/lab3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/propaganda/Desktop/основы проги (с#)/lab3/obj/Debug/net9.0/lab3.AssemblyInfoInputs.cache
+/Users/propaganda/Desktop/основы проги (с#)/lab3/obj/Debug/net9.0/lab3.AssemblyInfo.cs
+/Users/propaganda/Desktop/основы проги (с#)/lab3/obj/Debug/net9.0/lab3.csproj.CoreCompileInputs.cache
+/Users/propaganda/Desktop/основы проги (с#)/lab3/obj/Debug/net9.0/lab3.dll
+/Users/propaganda/Desktop/основы проги (с#)/lab3/obj/Debug/net9.0/refint/lab3.dll
+/Users/propaganda/Desktop/основы проги (с#)/lab3/obj/Debug/net9.0/lab3.pdb
+/Users/propaganda/Desktop/основы проги (с#)/lab3/obj/Debug/net9.0/lab3.genruntimeconfig.cache
+/Users/propaganda/Desktop/основы проги (с#)/lab3/obj/Debug/net9.0/ref/lab3.dll
